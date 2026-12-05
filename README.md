@@ -2,7 +2,7 @@
 
 A web-based application that helps doctors monitor leg swelling: a patient list, leg photos, and an interactive 3D visualization, cross-sectional volume measurement, long-term trend tracking, and A4 size PDF reports. program displaying leg models and volume. This project is developed by a collaborative undergraduate project between **MUICT** and **SCG**. 
 
-**Live Demonstration:** [Open the live web application](https://YOUR-VERCEL-LINK.vercel.app)
+**Live Demonstration:** [Open the live web application](https://sunapat.github.io/SCGxMUICT/#/login)
 
 *(Log in to the demo in one click or use `doctor1` / `admin` password `demo1234` — all data is 100% synthetic)*
 
